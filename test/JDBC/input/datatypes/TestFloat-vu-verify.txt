@@ -1,1 +1,0 @@
-SELECT * FROM h66e035_FLOAT_dt;

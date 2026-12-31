@@ -1,3 +1,0 @@
--- tsql
-DROP TABLE foo;
-GO

@@ -1,4 +1,0 @@
-drop procedure babel_sp_special_columns_100_dep_vu_prepare_p2
-drop procedure babel_sp_special_columns_100_dep_vu_prepare_p1
-drop table babel_sp_special_columns_100_dep_vu_prepare_t1
-go

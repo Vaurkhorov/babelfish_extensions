@@ -1,1 +1,0 @@
-DROP TABLE h358e2b_TestDatetime_vu_prepare_dt;

@@ -1,1 +1,0 @@
-DROP TABLE h565b77_testBIGINT_dt;

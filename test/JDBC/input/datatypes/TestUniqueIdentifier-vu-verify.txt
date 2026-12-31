@@ -1,1 +1,0 @@
-SELECT * FROM h50a809_uniqueidentifier_dt;

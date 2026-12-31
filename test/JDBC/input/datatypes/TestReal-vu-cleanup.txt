@@ -1,1 +1,0 @@
-DROP TABLE h5388c6_REAL_dt;

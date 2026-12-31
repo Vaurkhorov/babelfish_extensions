@@ -1,7 +1,0 @@
-Drop table h5c5631_TestTime1
-Drop table h5c5631_TestTime2
-Drop table h5c5631_TestTime3
-Drop table h5c5631_TestTime4
-Drop table h5c5631_TestTime5
-Drop table h5c5631_TestTime6
-Drop table h5c5631_TestTime7

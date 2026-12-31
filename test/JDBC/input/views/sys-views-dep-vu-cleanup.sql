@@ -1,5 +1,0 @@
-DROP PROCEDURE sys_views_dep_vu_prepare_p1
-DROP FUNCTION sys_views_dep_vu_prepare_f1
-DROP VIEW sys_views_dep_vu_prepare_v1
-DROP VIEW sys_views_dep_vu_prepare_t1
-GO

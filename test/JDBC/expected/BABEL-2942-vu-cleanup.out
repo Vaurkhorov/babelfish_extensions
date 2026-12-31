@@ -1,4 +1,0 @@
-drop table babel_2942_vu_prepare_t_japan_csas;
-drop table babel_2942_vu_prepare_t_japan_cias;
-drop table babel_2942_vu_prepare_t_japan_ciai;
-GO

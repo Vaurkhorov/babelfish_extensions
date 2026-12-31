@@ -1,7 +1,0 @@
-select * from h5c5631_TestTime1
-select * from h5c5631_TestTime2
-select * from h5c5631_TestTime3
-select * from h5c5631_TestTime4
-select * from h5c5631_TestTime5
-select * from h5c5631_TestTime6
-select * from h5c5631_TestTime7

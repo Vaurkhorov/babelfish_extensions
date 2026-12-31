@@ -1,1 +1,0 @@
-SELECT * FROM h0ea2d9_TEXT_dt;

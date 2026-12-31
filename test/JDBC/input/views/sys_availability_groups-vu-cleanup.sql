@@ -1,8 +1,0 @@
-DROP VIEW sys_availability_groups_test_view
-GO
-
-DROP PROC sys_availability_groups_test_proc
-GO
-
-DROP FUNCTION sys_availability_groups_test_func
-GO

@@ -1,6 +1,0 @@
-drop table insteadoftriggers_with_transaction_vu_prepare_t1;
-go
-drop table insteadoftriggers_with_transaction_vu_prepare_t2;
-go
-drop table insteadoftriggers_with_transaction_vu_prepare_t3;
-go
